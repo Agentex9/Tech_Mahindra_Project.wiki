@@ -2,7 +2,7 @@
 
 _Plataforma web para la gestión y seguimiento de proyectos de software._
 
-Nombre del Equipo: Pitufos Limited Co.
+Nombre del Equipo: **Pitufos Limited Co.**
 
 El objetivo de WorkTrack es desarrollar una aplicación web que permita gestionar proyectos de software de manera estructurada, facilitando la planificación, organización, monitoreo y control de actividades dentro de un equipo de desarrollo.
 
