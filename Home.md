@@ -24,7 +24,7 @@ _Soluciones Propuestas_
 
 WorkTrack propone una plataforma unificada que centraliza la gestión de proyectos y tareas en un solo sistema. La solución permite estructurar la información, asignar responsabilidades claras, actualizar estados en tiempo casi real y visualizar métricas clave desde un panel principal. Además, incorpora registro de riesgos, trazabilidad de cambios y generación de reportes, facilitando el control y la supervisión continua del proyecto.
 
-Integrantes del Equipo
+_Integrantes del Equipo_
 
 Homero Garza Cavazos – A01178550
 
