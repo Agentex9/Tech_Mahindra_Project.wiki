@@ -43,4 +43,5 @@ Gabriel Martinez Alcazar – A01571698
 [SRSTemplate_IEEE830 (1).pdf](https://github.com/user-attachments/files/25564163/SRSTemplate_IEEE830.1.pdf)
 
 <img width="1536" height="1024" alt="MockUp" src="https://github.com/user-attachments/assets/d5d938ed-e4dc-4daf-a2da-75ee29294fcc" />
-![ERD](https://github.com/user-attachments/assets/6b9bf0ec-59c4-407b-b45e-f200a8ce7532)
+
+![ERD](https://github.com/user-attachments/assets/5b0d535b-a8e0-4d26-af48-f8620c176264)
