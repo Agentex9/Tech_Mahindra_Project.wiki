@@ -12,7 +12,8 @@ WorkTrack está orientado a entornos de desarrollo de software donde es necesari
 
 _Alcance del Sistema_
 
-WorkTrack incluye autenticación de usuarios, creación y edición de proyectos, gestión de tareas con asignación de responsables, actualización de estados de trabajo, registro de riesgos e incidencias, visualización de métricas en un panel principal, funcionalidades de búsqueda y filtrado, historial de actividad y exportación de reportes.
+WorkTrack incluye autenticación
+ de usuarios, creación y edición de proyectos, gestión de tareas con asignación de responsables, actualización de estados de trabajo, registro de riesgos e incidencias, visualización de métricas en un panel principal, funcionalidades de búsqueda y filtrado, historial de actividad y exportación de reportes.
 
 La solución será desarrollada como una aplicación web con arquitectura modular, asegurando mantenibilidad, escalabilidad y disponibilidad adecuada para su uso en entornos organizacionales.
 
@@ -33,3 +34,10 @@ Sebastian Rivero Masante – A01178552
 Diego Armando Lumbreras – A00836134
 
 Gabriel Martinez Alcazar – A01571698
+
+**Plan de Proyecto y Documento de Requerimientos**
+[Documento de Administración.pdf](https://github.com/user-attachments/files/25564157/Documento.de.Administracion.pdf)
+[Plan de Pruebas.pdf](https://github.com/user-attachments/files/25564159/Plan.de.Pruebas.pdf)
+[SRSTemplate_IEEE830 (1).pdf](https://github.com/user-attachments/files/25564163/SRSTemplate_IEEE830.1.pdf)
+<img width="1536" height="1024" alt="MockUp" src="https://github.com/user-attachments/assets/d5d938ed-e4dc-4daf-a2da-75ee29294fcc" />
+![ERD](https://github.com/user-attachments/assets/6b9bf0ec-59c4-407b-b45e-f200a8ce7532)
