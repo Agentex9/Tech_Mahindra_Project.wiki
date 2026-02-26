@@ -36,6 +36,7 @@ Diego Armando Lumbreras – A00836134
 Gabriel Martinez Alcazar – A01571698
 
 **Plan de Proyecto y Documento de Requerimientos**
+
 [Documento de Administración.pdf](https://github.com/user-attachments/files/25564157/Documento.de.Administracion.pdf)
 
 [Plan de Pruebas.pdf](https://github.com/user-attachments/files/25564159/Plan.de.Pruebas.pdf)
