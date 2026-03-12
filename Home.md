@@ -25,6 +25,15 @@ _Soluciones Propuestas_
 
 WorkTrack propone una plataforma unificada que centraliza la gestión de proyectos y tareas en un solo sistema. La solución permite estructurar la información, asignar responsabilidades claras, actualizar estados en tiempo casi real y visualizar métricas clave desde un panel principal. Además, incorpora registro de riesgos, trazabilidad de cambios y generación de reportes, facilitando el control y la supervisión continua del proyecto.
 
+_Implementación de IA_
+La implementación del módulo de inteligencia artificial en WorkTrack se plantea mediante una arquitectura RAG (Retrieval-Augmented Generation), tal como se muestra en la arquitectura del sistema. Este enfoque permitirá que el asistente no responda únicamente con conocimiento general del modelo, sino también con información relevante y contextual obtenida desde los datos del propio sistema.
+
+De manera general, el funcionamiento será el siguiente: cuando el usuario realice una consulta dentro del asistente, el sistema enviará esa pregunta al backend, donde primero se realizará un proceso de recuperación de información. Para esto, los datos relevantes del sistema, como tareas, riesgos, métricas, descripciones de proyectos o documentación asociada, podrán transformarse en embeddings y almacenarse en una base de datos vectorial o vector store. A partir de ahí, cuando el usuario haga una pregunta, el sistema buscará los fragmentos de información más relacionados semánticamente con la consulta y los utilizará como contexto para generar una respuesta más precisa.
+
+Posteriormente, ese contexto recuperado se enviará junto con la consulta del usuario a un LLM (Large Language Model), que será el encargado de construir la respuesta final en lenguaje natural. De esta forma, el asistente podrá ofrecer respuestas más útiles, aterrizadas al proyecto activo y alineadas con la información real almacenada en la plataforma, en lugar de responder de forma completamente genérica.
+
+Actualmente, el equipo contempla distintas alternativas para el modelo de lenguaje que se utilizará en esta capa. Entre las opciones consideradas se encuentran servicios como OpenAI, Gemini y otros proveedores similares. Sin embargo, esta decisión todavía no ha sido cerrada, ya que primero se evaluarán aspectos como costo, facilidad de integración, calidad de respuesta, tiempo de respuesta, compatibilidad con la arquitectura backend y capacidad para trabajar de manera efectiva con el esquema RAG propuesto.
+
 _Integrantes del Equipo_
 
 Homero Garza Cavazos – A01178550
@@ -37,11 +46,13 @@ Gabriel Martinez Alcazar – A01571698
 
 **Plan de Proyecto y Documento de Requerimientos**
 
+En este documento se especifican las Historias de Usuario y los Requerimientos
+[SRSTemplate_IEEE830 (3).pdf](https://github.com/user-attachments/files/25954731/SRSTemplate_IEEE830.3.pdf)
+
 [Documento de Administración.pdf](https://github.com/user-attachments/files/25564157/Documento.de.Administracion.pdf)
 
 [Plan de Pruebas.pdf](https://github.com/user-attachments/files/25564159/Plan.de.Pruebas.pdf)
 
-[SRSTemplate_IEEE830 (1).pdf](https://github.com/user-attachments/files/25564163/SRSTemplate_IEEE830.1.pdf)
 
 <img width="1536" height="1024" alt="MockUp" src="https://github.com/user-attachments/assets/d5d938ed-e4dc-4daf-a2da-75ee29294fcc" />
 
