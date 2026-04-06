@@ -1,19 +1,19 @@
-WorkTrack
+**WorkTrack**
 
 Plataforma web para la gestión y seguimiento de proyectos de software
 
-Equipo: Pitufos Limited Co.
+Equipo: _Pitufos Limited Co._
 
-1. Descripción del Proyecto
+**Descripción del Proyecto**
 Problema que resuelve
 
 En los entornos de desarrollo de software, la información de los proyectos suele encontrarse distribuida en distintas herramientas, lo que dificulta la trazabilidad, el seguimiento del progreso y la toma de decisiones. Esta fragmentación genera desorganización, falta de visibilidad y retrasos en la ejecución.
 
-Objetivo
+**Objetivo**
 
 Desarrollar una plataforma web que centralice la gestión de proyectos de software, permitiendo planificar, organizar, monitorear y controlar las actividades de un equipo desde un solo entorno digital.
 
-Alcance
+**Alcance**
 
 WorkTrack incluye:
 
